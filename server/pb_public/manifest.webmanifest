@@ -1,0 +1,10 @@
+{
+  "name": "Undercover Word",
+  "short_name": "Undercover",
+  "description": "A social deduction game for friends.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11142b",
+  "theme_color": "#11142b",
+  "icons": [{"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

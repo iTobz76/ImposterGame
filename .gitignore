@@ -1,0 +1,6 @@
+server/pb_data/
+server/.env
+node_modules/
+*.zip
+*.log
+.env

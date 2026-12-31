@@ -1,0 +1,12 @@
+name: undercover
+services:
+  undercover:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8091:8090"
+    volumes:
+      - ./pb_data:/app/pb_data
+      - ./pb_public:/app/pb_public:ro
+      - ./pb_hooks:/app/pb_hooks:ro
+      - ./pb_migrations:/app/pb_migrations:ro
