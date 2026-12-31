@@ -2,6 +2,8 @@
 
 An original social-deduction party game, inspired by the one-word imposter format. This first version is a website/PWA, with a separate PocketBase server in the same style as BuildPath. A native iPhone app is not included yet.
 
+**Website: https://undercover-imposter.perthhomelab.dev**
+
 ## Play
 
 - To see your card (in either mode), hold the card with your name on it and slide up. Let go and it covers itself again. With a keyboard, hold Space or Enter.
